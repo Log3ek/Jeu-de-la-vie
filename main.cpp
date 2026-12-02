@@ -23,3 +23,8 @@
 // - void runTests();
 //     -> appelle testGrid sur quelques cas connus (bloc stable, clignotant,
 //        planeur) et affiche le résultat
+
+int main (){
+  
+  return 0;
+}
