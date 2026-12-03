@@ -10,15 +10,3 @@
 //   - virtual const CellState& next(bool shouldLive) const = 0;
 //       -> renvoie l'état suivant en fonction du verdict de la règle
 //   - virtual ~CellState() = default;
-
-#ifndef CELLSTATE_H
-#define CELLSTATE_H
-
-class CellState {
-public:
-    virtual bool isAlive() const = 0;
-    virtual const CellState& next(bool shouldLive) const = 0;
-    virtual ~CellState() = default;
-};
-
-#endif
