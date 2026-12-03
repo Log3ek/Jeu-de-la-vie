@@ -10,3 +10,14 @@
 //   - virtual bool shouldLive(bool alive, int aliveNeighbors) const = 0;
 //       -> dit si la cellule doit être vivante à la génération suivante
 //   - virtual ~Rule() = default;
+
+#ifndef RULE_H
+#define RULE_H
+
+class Rule {
+public:
+    virtual bool shouldLive(bool alive, int aliveNeighbors) const = 0;
+    virtual ~Rule() = default;
+};
+
+#endif
